@@ -380,21 +380,26 @@
             <span class="me">Eike Osmers</span>,
             Dorothea Kolossa
           </div>
-          <div class="pub-venue">arXiv preprint, 2026</div>
+          <div class="pub-venue">Journal of Neural Engineering, 2026</div>
           <div class="pub-links">
-            <a href="https://arxiv.org/abs/2601.13962" target="_blank">Paper</a>
+            <a href="https://doi.org/10.1088/1741-2552/aecafc" target="_blank">Paper</a>
             <a href="https://github.com/eikeosmers/cecht" target="_blank">Code</a>
             <a class="bibtex-toggle" onclick="toggleBibtex(this)">BibTeX</a>
           </div>
-          <pre class="bibtex-block">@misc{osmers2026optimalcalibrationendpointcorrectedhilbert,
-      title={Optimal Calibration of the endpoint-corrected Hilbert Transform}, 
-      author={Eike Osmers and Dorothea Kolossa},
-      year={2026},
-      eprint={2601.13962},
-      archivePrefix={arXiv},
-      primaryClass={eess.SP},
-      url={https://arxiv.org/abs/2601.13962}, 
-}</pre>
+          <pre class="bibtex-block">@article{Osmers_2026,
+			doi = {10.1088/1741-2552/aecafc},
+			url = {https://doi.org/10.1088/1741-2552/aecafc},
+			year = {2026},
+			month = {dec},
+			publisher = {IOP Publishing},
+			volume = {23},
+			number = {6},
+			pages = {066061},
+			author = {Osmers, Eike and Kolossa, Dorothea},
+			title = {Optimal calibration of the endpoint-corrected Hilbert transform},
+			journal = {Journal of Neural Engineering},
+			abstract = {Objective. Accurate, low-latency estimates of the instantaneous phase of oscillations are essential for closed-loop sensing and actuation, including (but not limited to) phase-locked neurostimulation and other real-time applications. The endpoint-corrected Hilbert transform (ecHT) reduces boundary artefacts of the Hilbert transform by applying a causal narrow-band filter to the analytic spectrum. This improves the phase estimate for the most recent sample. Despite its widespread use, the systematic endpoint distortions of ecHT have lacked a principled, closed-form analysis. Approach. In this study, we analytically derive the ecHT endpoint operator and demonstrate that its output can be decomposed into a desired positive-frequency term (a deterministic complex gain that induces a calibratable amplitude/phase bias) and a residual leakage term that sets an irreducible variance floor under scalar calibration. Main results. This yields (i) an explicit characterisation and bounds on endpoint phase/amplitude error, (ii) a closed-form mean-squared-error-optimal scalar calibration, and (iii) practical design rules relating window length, filter bandwidth and order, and centre-frequency mismatch to residual bias via an endpoint group delay. The calibrated ecHT achieves a mean phase error close to zero and is computationally compatible with real-time pipelines. Significance. By separating correctable bias from irreducible, leakage-induced error, we provide a drop-in improvement for existing ecHT pipelines with negligible computational overhead, supporting reliable closed-loop neurostimulation and other real-time applications. Code and analyses are provided at https://github.com/eikeosmers/cecHT.}
+			}</pre>
         </div>
       </div><!-- /.pub -->
 
